@@ -1,9 +1,8 @@
 # fmt: off
 LOMBOK_VERSION = "1.18.38"
 LOMBOK_URL = "https://repo1.maven.org/maven2/org/projectlombok/lombok/{version}/lombok-{version}.jar"
-JDTLS_VERSION = "1.47.0"
-JDTLS_TAR_URL_FILE = "https://download.eclipse.org/jdtls/milestones/{version}/latest.txt"
-JDTLS_URL = "https://download.eclipse.org/jdtls/milestones/{version}/{tar}"
+JDTLS_VERSION = "1.59.0-202605111959"
+JDTLS_URL = "https://download.eclipse.org/jdtls/snapshots/jdt-language-server-{version}.tar.gz"
 VSCODE_PLUGINS = {
     "vscode-java-debug": {
         "url": "https://open-vsx.org/api/vscjava/vscode-java-debug/{version}/file/vscjava.vscode-java-debug-{version}.vsix",
